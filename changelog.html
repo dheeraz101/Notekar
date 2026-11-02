@@ -628,9 +628,9 @@
     <div class="stats-strip">
       <span><strong id="statCount">47</strong> Releases</span>
       <span>•</span>
-      <span>Latest: <strong id="statLatest">v7.5.7</strong></span>
+      <span>Latest: <strong id="statLatest">v7.5.12</strong></span>
       <span>•</span>
-      <span>Updated: <strong>Oct 2026</strong></span>
+      <span>Updated: <strong>Nov 2026</strong></span>
     </div>
   </section>
 
@@ -677,6 +677,75 @@
 <script>
   // Top recent releases fallback embedded directly for instant 0ms first-paint
   const EMBEDDED_RELEASES = [
+    {
+        "version": "7.5.12",
+        "buildNumber": "26BR1101",
+        "releaseDate": "2026-11-01",
+        "channel": "beta",
+        "channelTag": "[Beta]",
+        "isBeta": true,
+        "edition": "Quick Settings Tile, Canvas Habits & Apple HIG Surgery",
+        "badgeColor": "#FF9F0A",
+        "isLatest": true,
+        "highlights": [
+            {
+                "title": "Quick Settings Notification Tile",
+                "description": "Toggle the floating timer bubble on or off directly from Android's status bar notification shade without needing to open the app.",
+                "icon": "notifications_active_rounded"
+            },
+            {
+                "title": "Interactive Bubble Dismissal Target",
+                "description": "Drag the floating bubble to the bottom screen '\u2715' drop-target to dismiss it with tactile feedback, or re-summon via the Quick Settings Tile.",
+                "icon": "cancel_rounded"
+            },
+            {
+                "title": "Canvas Habit Creator & Editor",
+                "description": "Interactive bottom sheet to author custom habits directly on the canvas with emoji selector, custom interval cadences, and deletion safeguards.",
+                "icon": "playlist_add_check_rounded"
+            },
+            {
+                "title": "Media Symmetry in Note Previews",
+                "description": "Listen to audio voice memos with inline playback waveforms and inspect photo moments directly within the note preview modal.",
+                "icon": "graphic_eq_rounded"
+            },
+            {
+                "title": "Sovereign App Permissions Dashboard",
+                "description": "Comprehensive live inspection of all 7 device capabilities with decoupled full-width titles, monospace chips, and iOS 'Enable \u203a' action pills.",
+                "icon": "security_rounded"
+            },
+            {
+                "title": "Global Content Rating Scorecard",
+                "description": "Official IARC Everyone, ESRB E, and PEGI 3 certifications with 0/5 mature topics scorecard using Apple soft-tinted squircle badges.",
+                "icon": "verified_user_rounded"
+            },
+            {
+                "title": "Data Safety Sovereignty Nutrition Card",
+                "description": "Google Play Store disclosures in a continuous 24pt squircle container with 100% on-device local Isar encryption verification.",
+                "icon": "shield_rounded"
+            },
+            {
+                "title": "Apple HIG Visual Surgery & Typography",
+                "description": "Zero text truncation, 44pt touch targets, whisper-thin borders, and adaptive headers withstanding 200% accessibility font scaling.",
+                "icon": "brush_rounded"
+            }
+        ],
+        "fullChangelog": [
+            "Quick Settings Tile: Added FloatingBubbleTileService to toggle floating timer bubble directly from Android notification shade",
+            "Interactive Bubble Dismissal: Bottom screen '\u2715' drop-target dismissal with drag-to-delete gesture and quick re-summon via tile or widget",
+            "Canvas Habit Creator: Added AddEditHabitSheet with custom emoji picker, interval cadences, and deletion confirmation safeguards",
+            "Media Symmetry: TimelineVoicePlayerPill audio playback and TimelineMediaAttachmentCard photo previews inside NotePreviewSheet",
+            "App Permissions Dashboard: Added AppPermissionsSettingsPage inspecting all 7 device permissions with decoupled full-width titles and monospace chips",
+            "Content Rating Disclosures: Added ContentRatingSettingsPage with IARC 3+, ESRB E, PEGI 3, USK 0 certifications and 0/5 mature topics scorecard",
+            "Data Safety Nutrition Card: Redesigned DataSafetySettingsPage top card with 24pt squircle curvature, 20x20 checkmark pills, and Isar local encryption disclosures",
+            "App Icons Header: Redesigned AppIconsSettingsPage instruction card with responsive adaptive Wrap header supporting up to 200% font scaling",
+            "Touch Target Enforcement: Checkpoints quick bar touch targets reinforced to Apple HIG 44pt minimum",
+            "Pre-commit Code Quality: 100% codebase formatted with dart format, 0 analyzer issues, and 422 passing automated tests"
+        ],
+        "downloads": {
+            "universalApk": "https://github.com/dheeraz101/Notekar-Android/releases/download/v7.5.12/NoteKar-v7.5.12-universal-release.apk",
+            "arm64Apk": "https://github.com/dheeraz101/Notekar-Android/releases/download/v7.5.12/NoteKar-v7.5.12-arm64-v8a-release.apk"
+        }
+    },
     {
       "version": "7.5.7",
       "buildNumber": "26BR1004",

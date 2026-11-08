@@ -628,7 +628,7 @@
     <div class="stats-strip">
       <span><strong id="statCount">47</strong> Releases</span>
       <span>•</span>
-      <span>Latest: <strong id="statLatest">v7.5.12</strong></span>
+      <span>Latest: <strong id="statLatest">v7.5.13</strong></span>
       <span>•</span>
       <span>Updated: <strong>Nov 2026</strong></span>
     </div>
@@ -677,6 +677,91 @@
 <script>
   // Top recent releases fallback embedded directly for instant 0ms first-paint
   const EMBEDDED_RELEASES = [
+    {
+        "version": "7.5.13",
+        "buildNumber": "26BR1107",
+        "releaseDate": "2026-11-07",
+        "channel": "beta",
+        "channelTag": "[Beta]",
+        "isBeta": true,
+        "edition": "Classic iOS Switches, Hierarchical Navigation & Apple HIG Architecture",
+        "badgeColor": "#FF9F0A",
+        "isLatest": true,
+        "highlights": [
+                {
+                        "title": "Classic iOS Custom Switch Toggles",
+                        "description": "Restored authentic custom iOS switch with 62x32 track, 34x28 white pill thumb, fluid mechanical stretch, and Apple HIG Accessibility markings.",
+                        "icon": "toggle_on_rounded"
+                },
+                {
+                        "title": "Hierarchical Settings Back-Navigation",
+                        "description": "Full 3-tier navigation stack and parent category tracking ensuring swipe-back and back buttons return to the immediate upper page rather than collapsing to root.",
+                        "icon": "account_tree_rounded"
+                },
+                {
+                        "title": "Apple HIG & BitChord Precision Architecture",
+                        "description": "Continuous squircle tokens with 60.7% corner smoothing, positive SF Pro micro-typography tracking, lifted pill segmented controls, and de-pilled action buttons.",
+                        "icon": "auto_awesome_rounded"
+                },
+                {
+                        "title": "Routine Habit Checkpoints & Consistency",
+                        "description": "Edit or delete any habit checkpoint with confirmation sheets, and author custom categories with dedicated color palettes and emoji pickers.",
+                        "icon": "playlist_add_check_rounded"
+                },
+                {
+                        "title": "Timeline Rich Markdown & Expandable Notes",
+                        "description": "Formatted bold, italic, code, blockquotes, and bullet lists rendered directly on timeline cards with inline 'Show more / Show less' expansion.",
+                        "icon": "notes_rounded"
+                },
+                {
+                        "title": "Zero-Knowledge Vault 100k Hardening",
+                        "description": "Upgraded key derivation to OWASP-standard 100,000 PBKDF2 iterations, note composer draft protection, and dynamic window obfuscation.",
+                        "icon": "lock_outline_rounded"
+                },
+                {
+                        "title": "Android 14/15 Parity & Modern System Integrations",
+                        "description": "Predictive Back gesture support across modal sheets, themed adaptive monochrome launcher icons, and 120Hz hardware vsync parallax motion.",
+                        "icon": "android_rounded"
+                },
+                {
+                        "title": "Universal Ledger & Analytics Performance",
+                        "description": "Duration-weighted time-slot bias with cross-midnight interval slicing and GPU-accelerated annual activity heatmap CustomPainter.",
+                        "icon": "analytics_rounded"
+                }
+        ],
+        "fullChangelog": {
+                "What's New": [
+                        "Classic iOS Custom Switch Toggles (Commit 9a166b26): Exact 62x32 track, 34x28 white pill thumb, fluid mechanical stretch, and Apple HIG Accessibility markings.",
+                        "Hierarchical Settings Back-Navigation: 3-tier navigation stack ensuring swipe-back and back buttons return to the immediate parent category.",
+                        "Apple HIG & BitChord Precision Architecture: Continuous squircle tokens with 60.7% corner smoothing, SF Pro tracking physics, and lifted pill segmented controls.",
+                        "Routine Habit Checkpoints: Universal deletion, inline editing, and dynamic custom category authoring with color palettes and emoji pickers.",
+                        "Timeline Rich Markdown & Expandable Notes: Formatted inline markdown rendering and 'Show more / Show less' expandable note cards.",
+                        "Zero-Knowledge Vault Hardening: Upgraded key derivation to OWASP-standard 100,000 PBKDF2 iterations and note composer draft auto-saving.",
+                        "Android 14/15 System Parity: Predictive Back gesture support across modal sheets and Material You themed adaptive monochrome launcher icons.",
+                        "Universal Ledger & Analytics Performance: Duration-weighted time-slot bias with cross-midnight interval slicing and GPU heatmap CustomPainter."
+                ],
+                "Improvements & Bug Fixes": [
+                        "Fixed duplicate PopScope invocation on Android system back gestures, ensuring one-tier-at-a-time ascension.",
+                        "Hardened predictive edge-swipe touch-slop recognition threshold in PredictiveBackPeek.",
+                        "Reconciled controlled switch visual state when parent rejects state change.",
+                        "Added modal dismissal before official bulletins sheet navigation actions.",
+                        "Debounced audio player drag seeking to 50ms for smooth 120fps playhead tracking.",
+                        "Hardware-synced Vsync Ticker parallax tilt smoothing with lifecycle backgrounding pause.",
+                        "System overlay permission listener auto-recovering bubble service on resume from Android settings.",
+                        "Narrow-viewport RenderFlex overflow guards across display and profile settings pages."
+                ],
+                "Integrity & Technical Details": [
+                        "Automated Tests: 513 unit & widget tests passing (100% green across 272 test suites).",
+                        "Static Analysis: 0 issues found across entire codebase (flutter analyze).",
+                        "Code Formatting: 100% compliant with dart format.",
+                        "Architecture: 100% offline-first, zero telemetry, local Isar encryption."
+                ]
+        },
+        "downloads": {
+                "universalApk": "https://github.com/dheeraz101/Notekar-Android/releases/download/v7.5.13/NoteKar-v7.5.13-universal-release.apk",
+                "arm64Apk": "https://github.com/dheeraz101/Notekar-Android/releases/download/v7.5.13/NoteKar-v7.5.13-arm64-v8a-release.apk"
+        }
+},
     {
         "version": "7.5.12",
         "buildNumber": "26BR1101",

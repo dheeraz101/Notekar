@@ -677,230 +677,349 @@
 <script>
   // Top recent releases fallback embedded directly for instant 0ms first-paint
   const EMBEDDED_RELEASES = [
-    {
-        "version": "7.5.13",
-        "buildNumber": "26BR1107",
-        "releaseDate": "2026-11-07",
-        "channel": "beta",
-        "channelTag": "[Beta]",
-        "isBeta": true,
-        "edition": "Classic iOS Switches, Hierarchical Navigation & Apple HIG Architecture",
-        "badgeColor": "#FF9F0A",
-        "isLatest": true,
-        "highlights": [
-                {
-                        "title": "Classic iOS Custom Switch Toggles",
-                        "description": "Restored authentic custom iOS switch with 62x32 track, 34x28 white pill thumb, fluid mechanical stretch, and Apple HIG Accessibility markings.",
-                        "icon": "toggle_on_rounded"
-                },
-                {
-                        "title": "Hierarchical Settings Back-Navigation",
-                        "description": "Full 3-tier navigation stack and parent category tracking ensuring swipe-back and back buttons return to the immediate upper page rather than collapsing to root.",
-                        "icon": "account_tree_rounded"
-                },
-                {
-                        "title": "Apple HIG & BitChord Precision Architecture",
-                        "description": "Continuous squircle tokens with 60.7% corner smoothing, positive SF Pro micro-typography tracking, lifted pill segmented controls, and de-pilled action buttons.",
-                        "icon": "auto_awesome_rounded"
-                },
-                {
-                        "title": "Routine Habit Checkpoints & Consistency",
-                        "description": "Edit or delete any habit checkpoint with confirmation sheets, and author custom categories with dedicated color palettes and emoji pickers.",
-                        "icon": "playlist_add_check_rounded"
-                },
-                {
-                        "title": "Timeline Rich Markdown & Expandable Notes",
-                        "description": "Formatted bold, italic, code, blockquotes, and bullet lists rendered directly on timeline cards with inline 'Show more / Show less' expansion.",
-                        "icon": "notes_rounded"
-                },
-                {
-                        "title": "Zero-Knowledge Vault 100k Hardening",
-                        "description": "Upgraded key derivation to OWASP-standard 100,000 PBKDF2 iterations, note composer draft protection, and dynamic window obfuscation.",
-                        "icon": "lock_outline_rounded"
-                },
-                {
-                        "title": "Android 14/15 Parity & Modern System Integrations",
-                        "description": "Predictive Back gesture support across modal sheets, themed adaptive monochrome launcher icons, and 120Hz hardware vsync parallax motion.",
-                        "icon": "android_rounded"
-                },
-                {
-                        "title": "Universal Ledger & Analytics Performance",
-                        "description": "Duration-weighted time-slot bias with cross-midnight interval slicing and GPU-accelerated annual activity heatmap CustomPainter.",
-                        "icon": "analytics_rounded"
-                }
-        ],
-        "fullChangelog": {
-                "What's New": [
-                        "Classic iOS Custom Switch Toggles (Commit 9a166b26): Exact 62x32 track, 34x28 white pill thumb, fluid mechanical stretch, and Apple HIG Accessibility markings.",
-                        "Hierarchical Settings Back-Navigation: 3-tier navigation stack ensuring swipe-back and back buttons return to the immediate parent category.",
-                        "Apple HIG & BitChord Precision Architecture: Continuous squircle tokens with 60.7% corner smoothing, SF Pro tracking physics, and lifted pill segmented controls.",
-                        "Routine Habit Checkpoints: Universal deletion, inline editing, and dynamic custom category authoring with color palettes and emoji pickers.",
-                        "Timeline Rich Markdown & Expandable Notes: Formatted inline markdown rendering and 'Show more / Show less' expandable note cards.",
-                        "Zero-Knowledge Vault Hardening: Upgraded key derivation to OWASP-standard 100,000 PBKDF2 iterations and note composer draft auto-saving.",
-                        "Android 14/15 System Parity: Predictive Back gesture support across modal sheets and Material You themed adaptive monochrome launcher icons.",
-                        "Universal Ledger & Analytics Performance: Duration-weighted time-slot bias with cross-midnight interval slicing and GPU heatmap CustomPainter."
-                ],
-                "Improvements & Bug Fixes": [
-                        "Fixed duplicate PopScope invocation on Android system back gestures, ensuring one-tier-at-a-time ascension.",
-                        "Hardened predictive edge-swipe touch-slop recognition threshold in PredictiveBackPeek.",
-                        "Reconciled controlled switch visual state when parent rejects state change.",
-                        "Added modal dismissal before official bulletins sheet navigation actions.",
-                        "Debounced audio player drag seeking to 50ms for smooth 120fps playhead tracking.",
-                        "Hardware-synced Vsync Ticker parallax tilt smoothing with lifecycle backgrounding pause.",
-                        "System overlay permission listener auto-recovering bubble service on resume from Android settings.",
-                        "Narrow-viewport RenderFlex overflow guards across display and profile settings pages."
-                ],
-                "Integrity & Technical Details": [
-                        "Automated Tests: 513 unit & widget tests passing (100% green across 272 test suites).",
-                        "Static Analysis: 0 issues found across entire codebase (flutter analyze).",
-                        "Code Formatting: 100% compliant with dart format.",
-                        "Architecture: 100% offline-first, zero telemetry, local Isar encryption."
-                ]
-        },
-        "downloads": {
-                "universalApk": "https://github.com/dheeraz101/Notekar-Android/releases/download/v7.5.13/NoteKar-v7.5.13-universal-release.apk",
-                "arm64Apk": "https://github.com/dheeraz101/Notekar-Android/releases/download/v7.5.13/NoteKar-v7.5.13-arm64-v8a-release.apk"
-        }
-},
-    {
-        "version": "7.5.12",
-        "buildNumber": "26BR1101",
-        "releaseDate": "2026-11-01",
-        "channel": "beta",
-        "channelTag": "[Beta]",
-        "isBeta": true,
-        "edition": "Quick Settings Tile, Canvas Habits & Apple HIG Surgery",
-        "badgeColor": "#FF9F0A",
-        "isLatest": true,
-        "highlights": [
-            {
-                "title": "Quick Settings Notification Tile",
-                "description": "Toggle the floating timer bubble on or off directly from Android's status bar notification shade without needing to open the app.",
-                "icon": "notifications_active_rounded"
-            },
-            {
-                "title": "Interactive Bubble Dismissal Target",
-                "description": "Drag the floating bubble to the bottom screen '\u2715' drop-target to dismiss it with tactile feedback, or re-summon via the Quick Settings Tile.",
-                "icon": "cancel_rounded"
-            },
-            {
-                "title": "Canvas Habit Creator & Editor",
-                "description": "Interactive bottom sheet to author custom habits directly on the canvas with emoji selector, custom interval cadences, and deletion safeguards.",
-                "icon": "playlist_add_check_rounded"
-            },
-            {
-                "title": "Media Symmetry in Note Previews",
-                "description": "Listen to audio voice memos with inline playback waveforms and inspect photo moments directly within the note preview modal.",
-                "icon": "graphic_eq_rounded"
-            },
-            {
-                "title": "Sovereign App Permissions Dashboard",
-                "description": "Comprehensive live inspection of all 7 device capabilities with decoupled full-width titles, monospace chips, and iOS 'Enable \u203a' action pills.",
-                "icon": "security_rounded"
-            },
-            {
-                "title": "Global Content Rating Scorecard",
-                "description": "Official IARC Everyone, ESRB E, and PEGI 3 certifications with 0/5 mature topics scorecard using Apple soft-tinted squircle badges.",
-                "icon": "verified_user_rounded"
-            },
-            {
-                "title": "Data Safety Sovereignty Nutrition Card",
-                "description": "Google Play Store disclosures in a continuous 24pt squircle container with 100% on-device local Isar encryption verification.",
-                "icon": "shield_rounded"
-            },
-            {
-                "title": "Apple HIG Visual Surgery & Typography",
-                "description": "Zero text truncation, 44pt touch targets, whisper-thin borders, and adaptive headers withstanding 200% accessibility font scaling.",
-                "icon": "brush_rounded"
-            }
-        ],
-        "fullChangelog": [
-            "Quick Settings Tile: Added FloatingBubbleTileService to toggle floating timer bubble directly from Android notification shade",
-            "Interactive Bubble Dismissal: Bottom screen '\u2715' drop-target dismissal with drag-to-delete gesture and quick re-summon via tile or widget",
-            "Canvas Habit Creator: Added AddEditHabitSheet with custom emoji picker, interval cadences, and deletion confirmation safeguards",
-            "Media Symmetry: TimelineVoicePlayerPill audio playback and TimelineMediaAttachmentCard photo previews inside NotePreviewSheet",
-            "App Permissions Dashboard: Added AppPermissionsSettingsPage inspecting all 7 device permissions with decoupled full-width titles and monospace chips",
-            "Content Rating Disclosures: Added ContentRatingSettingsPage with IARC 3+, ESRB E, PEGI 3, USK 0 certifications and 0/5 mature topics scorecard",
-            "Data Safety Nutrition Card: Redesigned DataSafetySettingsPage top card with 24pt squircle curvature, 20x20 checkmark pills, and Isar local encryption disclosures",
-            "App Icons Header: Redesigned AppIconsSettingsPage instruction card with responsive adaptive Wrap header supporting up to 200% font scaling",
-            "Touch Target Enforcement: Checkpoints quick bar touch targets reinforced to Apple HIG 44pt minimum",
-            "Pre-commit Code Quality: 100% codebase formatted with dart format, 0 analyzer issues, and 422 passing automated tests"
-        ],
-        "downloads": {
-            "universalApk": "https://github.com/dheeraz101/Notekar-Android/releases/download/v7.5.12/NoteKar-v7.5.12-universal-release.apk",
-            "arm64Apk": "https://github.com/dheeraz101/Notekar-Android/releases/download/v7.5.12/NoteKar-v7.5.12-arm64-v8a-release.apk"
-        }
-    },
-    {
-      "version": "7.5.7",
-      "buildNumber": "26BR1004",
-      "releaseDate": "2026-10-04",
-      "channel": "beta",
-      "channelTag": "[Beta]",
-      "isBeta": true,
-      "edition": "High-Performance Engine & Fault Isolation",
-      "isLatest": true,
-      "highlights": [
-        {
-          "title": "Concurrency Engine (Isolates)",
-          "description": "Heavy analytical computations offloaded to background isolates for locked 120fps UI scrolling."
-        },
-        {
-          "title": "High-Performance Search Indexing",
-          "description": "Sub-millisecond inverted token index engine with prefix trie hashtag autocomplete."
-        },
-        {
-          "title": "Circuit Breaker Fault Isolation",
-          "description": "Automated 3-strike circuit breaker protecting Digital Wellbeing and third-party integrations from cascading crashes."
-        },
-        {
-          "title": "Guaranteed Daily Maintenance",
-          "description": "Native AlarmManager midnight maintenance trigger for rolling snapshots and compaction."
-        }
-      ],
-      "fullChangelog": [
-        "Concurrency Engine: LifeAuditService and DashboardMetricsService computeAsync offloaded to background isolates via Isolate.run",
-        "High-Performance Search: Inverted token index and O(K) hashtag autocomplete in SearchIndexService",
-        "Storage Engine Evolution: O(1) ID lookups and O(log N) binary range queries in MomentRepository",
-        "Circuit Breaker Service: 3-strike failure isolation with manual resets in Diagnostics & God Mode",
-        "Guaranteed OS Maintenance: Android AlarmManager midnight maintenance trigger (ACTION_DAILY_MAINTENANCE)",
-        "History & Life Audit: Direct Life Audit action sheet route and PageStorageKey scroll preservation",
-        "State Decoupling: Native SettingsController migration and synchronized Android Kotlin-Flutter pause state",
-        "Automated test suites passing with zero analyzer issues and offline-first core architecture"
-      ],
-      "downloads": {
-        "universalApk": "https://github.com/dheeraz101/Notekar-Android/releases/download/v7.5.7/NoteKar-v7.5.7-universal-release.apk",
-        "arm64Apk": "https://github.com/dheeraz101/Notekar-Android/releases/download/v7.5.7/NoteKar-v7.5.7-arm64-v8a-release.apk"
+  {
+    "version": "7.5.14",
+    "buildNumber": "26BR1108",
+    "releaseDate": "2026-11-08",
+    "channel": "beta",
+    "channelTag": "[Beta]",
+    "isBeta": true,
+    "edition": "Classic iOS Switches & Habit Sessions",
+    "badgeColor": "#FF9F0A",
+    "isLatest": true,
+    "highlights": [
+      {
+        "title": "Classic iOS Switch Toggles",
+        "description": "Restored 62×32 custom iOS switch toggles with 34×28 pill thumb, +10px fluid mechanical stretch, drop shadow, and official Apple HIG '|' and 'O' accessibility indicators.",
+        "icon": "toggle_on_rounded"
+      },
+      {
+        "title": "Habit Live Sessions & Reverse Countdown",
+        "description": "Start habit live sessions with 15m, 30m, 45m, or custom duration targets and watch the chronometer count down in reverse with a tactile Stop control and auto-reset.",
+        "icon": "timer_rounded"
+      },
+      {
+        "title": "Permanent Session Merging & Mode Switching",
+        "description": "Merge individual timestamps into paired IN/OUT sessions with 100% database persistence across reloads. Reassign session modes directly from History.",
+        "icon": "merge_type_rounded"
+      },
+      {
+        "title": "Hierarchical Settings Navigation",
+        "description": "Full 3-tier navigation stack and ancestral resolution. Swiping back ascends to the immediate parent category instead of popping all the way back to root.",
+        "icon": "account_tree_rounded"
+      },
+      {
+        "title": "Apple HIG & BitChord Design Language",
+        "description": "Continuous squircle tokens with 60.7% corner smoothing, positive SF Pro micro-typography tracking (+0.05 to +0.2), full-width hero cards, and minimal badges.",
+        "icon": "auto_awesome_rounded"
+      },
+      {
+        "title": "1-Month Beta Milestone & Gated Builds",
+        "description": "Loyal beta testers unlocking 30 days of continuous testing receive an Apple HIG milestone notification unlocking Developer Experiments. 1-tap God Mode tester access.",
+        "icon": "military_tech_rounded"
+      },
+      {
+        "title": "Timeline Rich Markdown & Expandable Notes",
+        "description": "Inline bold, italic, code blocks, blockquotes, and bulleted lists formatted directly in timeline cards with 'Show more / Show less' expansion and debounced audio scrubbers.",
+        "icon": "notes_rounded"
+      },
+      {
+        "title": "Hardened Zero-Knowledge Vault (100k PBKDF2)",
+        "description": "Vault key derivation upgraded to OWASP-standard 100,000 PBKDF2 iterations, continuous note draft auto-saving with discard protection, and dynamic window obfuscation.",
+        "icon": "lock_outline_rounded"
       }
-    },
-    {
-      "version": "7.5.6",
-      "buildNumber": "26BR1002",
-      "releaseDate": "2026-10-02",
-      "channel": "beta",
-      "channelTag": "[Beta]",
-      "isBeta": true,
-      "edition": "Sovereign Goals, Activity Tags & Sensory Precision",
-      "isLatest": false,
-      "highlights": [
-        {
-          "title": "Apple HIG Goals & Pacing Engine",
-          "description": "Full-width goal cards, custom deadlines, pacing indicators, and session attribution."
-        },
-        {
-          "title": "Activity Quick-Tags & Note Pills",
-          "description": "15 research-backed daily activity tags with Cupertino glyphs and automatic timeline #tag pills."
-        },
-        {
-          "title": "Motivation Quick-Logging Popup",
-          "description": "Interactive notification quick-log dialog and photorealistic home screen widget previews."
-        }
+    ],
+    "items": [
+      "Classic iOS Switches, Habit Live Countdown, Merge Persistence & Apple HIG Architecture",
+      "+ Classic iOS Switch Toggles: Restored 62x32 custom switch with +10px mechanical stretch, Apple HIG '|' and 'O' markings, and row-touch stretch",
+      "+ Habit Live Sessions & Countdown: Target duration mode (15m, 30m, 45m) with reverse chronometer, dedicated Stop action, and default auto-reset",
+      "+ Permanent Session Merging: Merged IN/OUT sessions persist permanently across sheet reloads; reassign session modes directly in History",
+      "+ Hierarchical Navigation: Swiping back in deep settings subpages ascends to the immediate parent category instead of root",
+      "+ Apple HIG Design Polish: Minimal Data Safety hero card, full-width App Permissions status card, and clean Content Rating badges",
+      "+ Gated Developer Experiments: 30-day continuous beta milestone unlock notification, plus 1-tap God Mode tester access",
+      "+ Timeline Rich Markdown: Inline formatting for bold, italic, code, quotes, and bullet lists with 'Show more / Show less' expansion",
+      "+ Zero-Knowledge Vault Hardening: Key derivation hardened to 100,000 PBKDF2 iterations, note draft auto-saving, and discard protection"
+    ],
+    "downloadUrl": "https://github.com/dheeraz101/Notekar-Android/releases/download/v7.5.14/NoteKar-v7.5.14-beta.apk"
+  },
+  {
+    "version": "7.5.13",
+    "buildNumber": "26BR1107",
+    "releaseDate": "2026-11-07",
+    "channel": "beta",
+    "channelTag": "[Beta]",
+    "isBeta": true,
+    "edition": "Classic iOS Switches, Hierarchical Navigation & Apple HIG Architecture",
+    "badgeColor": "#FF9F0A",
+    "isLatest": false,
+    "highlights": [
+      {
+        "title": "Classic iOS Custom Switch Toggles",
+        "description": "Restored authentic custom iOS switch with 62x32 track, 34x28 white pill thumb, fluid mechanical stretch, and Apple HIG Accessibility markings.",
+        "icon": "toggle_on_rounded"
+      },
+      {
+        "title": "Hierarchical Settings Back-Navigation",
+        "description": "Full 3-tier navigation stack and parent category tracking ensuring swipe-back and back buttons return to the immediate upper page rather than collapsing to root.",
+        "icon": "account_tree_rounded"
+      },
+      {
+        "title": "Apple HIG & BitChord Precision Architecture",
+        "description": "Continuous squircle tokens with 60.7% corner smoothing, positive SF Pro micro-typography tracking, lifted pill segmented controls, and de-pilled action buttons.",
+        "icon": "auto_awesome_rounded"
+      },
+      {
+        "title": "Routine Habit Checkpoints & Consistency",
+        "description": "Edit or delete any habit checkpoint with confirmation sheets, and author custom categories with dedicated color palettes and emoji pickers.",
+        "icon": "playlist_add_check_rounded"
+      },
+      {
+        "title": "Timeline Rich Markdown & Expandable Notes",
+        "description": "Formatted bold, italic, code, blockquotes, and bullet lists rendered directly on timeline cards with inline 'Show more / Show less' expansion.",
+        "icon": "notes_rounded"
+      },
+      {
+        "title": "Zero-Knowledge Vault 100k Hardening",
+        "description": "Upgraded key derivation to OWASP-standard 100,000 PBKDF2 iterations, note composer draft protection, and dynamic window obfuscation.",
+        "icon": "lock_outline_rounded"
+      },
+      {
+        "title": "Android 14/15 Parity & Modern System Integrations",
+        "description": "Predictive Back gesture support across modal sheets, themed adaptive monochrome launcher icons, and 120Hz hardware vsync parallax motion.",
+        "icon": "android_rounded"
+      },
+      {
+        "title": "Universal Ledger & Analytics Performance",
+        "description": "Duration-weighted time-slot bias with cross-midnight interval slicing and GPU-accelerated annual activity heatmap CustomPainter.",
+        "icon": "analytics_rounded"
+      }
+    ],
+    "fullChangelog": {
+      "What's New": [
+        "Classic iOS Custom Switch Toggles (Commit 9a166b26): Exact 62x32 track, 34x28 white pill thumb, fluid mechanical stretch, and Apple HIG Accessibility markings.",
+        "Hierarchical Settings Back-Navigation: 3-tier navigation stack ensuring swipe-back and back buttons return to the immediate parent category.",
+        "Apple HIG & BitChord Precision Architecture: Continuous squircle tokens with 60.7% corner smoothing, SF Pro tracking physics, and lifted pill segmented controls.",
+        "Routine Habit Checkpoints: Universal deletion, inline editing, and dynamic custom category authoring with color palettes and emoji pickers.",
+        "Timeline Rich Markdown & Expandable Notes: Formatted inline markdown rendering and 'Show more / Show less' expandable note cards.",
+        "Zero-Knowledge Vault Hardening: Upgraded key derivation to OWASP-standard 100,000 PBKDF2 iterations and note composer draft auto-saving.",
+        "Android 14/15 System Parity: Predictive Back gesture support across modal sheets and Material You themed adaptive monochrome launcher icons.",
+        "Universal Ledger & Analytics Performance: Duration-weighted time-slot bias with cross-midnight interval slicing and GPU heatmap CustomPainter."
       ],
-      "fullChangelog": [
-        "Apple HIG goals redesign with custom deadlines, pacing indicators, and session attribution",
-        "15 daily activity quick-tags with dedicated settings page and automatic hashtag rendering",
-        "Interactive notification quick-log dialog in QuickNoteActivity with activity tag chips",
-        "Unified header rhythm card in DynamicHeaderCapsule; removed bottom clock complication",
+      "Improvements & Bug Fixes": [
+        "Fixed duplicate PopScope invocation on Android system back gestures, ensuring one-tier-at-a-time ascension.",
+        "Hardened predictive edge-swipe touch-slop recognition threshold in PredictiveBackPeek.",
+        "Reconciled controlled switch visual state when parent rejects state change.",
+        "Added modal dismissal before official bulletins sheet navigation actions.",
+        "Debounced audio player drag seeking to 50ms for smooth 120fps playhead tracking.",
+        "Hardware-synced Vsync Ticker parallax tilt smoothing with lifecycle backgrounding pause.",
+        "System overlay permission listener auto-recovering bubble service on resume from Android settings.",
+        "Narrow-viewport RenderFlex overflow guards across display and profile settings pages."
+      ],
+      "Integrity & Technical Details": [
+        "Automated Tests: 513 unit & widget tests passing (100% green across 272 test suites).",
+        "Static Analysis: 0 issues found across entire codebase (flutter analyze).",
+        "Code Formatting: 100% compliant with dart format.",
+        "Architecture: 100% offline-first, zero telemetry, local Isar encryption."
+      ]
+    },
+    "downloads": {
+      "universalApk": "https://github.com/dheeraz101/Notekar-Android/releases/download/v7.5.13/NoteKar-v7.5.13-universal-release.apk",
+      "arm64Apk": "https://github.com/dheeraz101/Notekar-Android/releases/download/v7.5.13/NoteKar-v7.5.13-arm64-v8a-release.apk"
+    }
+  },
+  {
+    "version": "7.5.12",
+    "buildNumber": "26BR1101",
+    "releaseDate": "2026-11-01",
+    "channel": "beta",
+    "channelTag": "[Beta]",
+    "isBeta": true,
+    "edition": "Quick Settings Tile, Canvas Habits & Apple HIG Surgery",
+    "badgeColor": "#FF9F0A",
+    "isLatest": false,
+    "highlights": [
+      {
+        "title": "Quick Settings Notification Tile",
+        "description": "Toggle the floating timer bubble on or off directly from Android's status bar notification shade without needing to open the app.",
+        "icon": "notifications_active_rounded"
+      },
+      {
+        "title": "Interactive Bubble Dismissal Target",
+        "description": "Drag the floating bubble to the bottom screen '✕' drop-target to dismiss it with tactile feedback, or re-summon via the Quick Settings Tile.",
+        "icon": "cancel_rounded"
+      },
+      {
+        "title": "Canvas Habit Creator & Editor",
+        "description": "Interactive bottom sheet to author custom habits directly on the canvas with emoji selector, custom interval cadences, and deletion safeguards.",
+        "icon": "playlist_add_check_rounded"
+      },
+      {
+        "title": "Media Symmetry in Note Previews",
+        "description": "Listen to audio voice memos with inline playback waveforms and inspect photo moments directly within the note preview modal.",
+        "icon": "graphic_eq_rounded"
+      },
+      {
+        "title": "Sovereign App Permissions Dashboard",
+        "description": "Comprehensive live inspection of all 7 device capabilities with decoupled full-width titles, monospace chips, and iOS 'Enable ›' action pills.",
+        "icon": "security_rounded"
+      },
+      {
+        "title": "Global Content Rating Scorecard",
+        "description": "Official IARC Everyone, ESRB E, and PEGI 3 certifications with 0/5 mature topics scorecard using Apple soft-tinted squircle badges.",
+        "icon": "verified_user_rounded"
+      },
+      {
+        "title": "Data Safety Sovereignty Nutrition Card",
+        "description": "Google Play Store disclosures in a continuous 24pt squircle container with 100% on-device local Isar encryption verification.",
+        "icon": "shield_rounded"
+      },
+      {
+        "title": "Apple HIG Visual Surgery & Typography",
+        "description": "Zero text truncation, 44pt touch targets, whisper-thin borders, and adaptive headers withstanding 200% accessibility font scaling.",
+        "icon": "brush_rounded"
+      }
+    ],
+    "fullChangelog": [
+      "Quick Settings Tile: Added FloatingBubbleTileService to toggle floating timer bubble directly from Android notification shade",
+      "Interactive Bubble Dismissal: Bottom screen '✕' drop-target dismissal with drag-to-delete gesture and quick re-summon via tile or widget",
+      "Canvas Habit Creator: Added AddEditHabitSheet with custom emoji picker, interval cadences, and deletion confirmation safeguards",
+      "Media Symmetry: TimelineVoicePlayerPill audio playback and TimelineMediaAttachmentCard photo previews inside NotePreviewSheet",
+      "App Permissions Dashboard: Added AppPermissionsSettingsPage inspecting all 7 device permissions with decoupled full-width titles and monospace chips",
+      "Content Rating Disclosures: Added ContentRatingSettingsPage with IARC 3+, ESRB E, PEGI 3, USK 0 certifications and 0/5 mature topics scorecard",
+      "Data Safety Nutrition Card: Redesigned DataSafetySettingsPage top card with 24pt squircle curvature, 20x20 checkmark pills, and Isar local encryption disclosures",
+      "App Icons Header: Redesigned AppIconsSettingsPage instruction card with responsive adaptive Wrap header supporting up to 200% font scaling",
+      "Touch Target Enforcement: Checkpoints quick bar touch targets reinforced to Apple HIG 44pt minimum",
+      "Pre-commit Code Quality: 100% codebase formatted with dart format, 0 analyzer issues, and 422 passing automated tests"
+    ],
+    "downloads": {
+      "universalApk": "https://github.com/dheeraz101/Notekar-Android/releases/download/v7.5.12/NoteKar-v7.5.12-universal-release.apk",
+      "arm64Apk": "https://github.com/dheeraz101/Notekar-Android/releases/download/v7.5.12/NoteKar-v7.5.12-arm64-v8a-release.apk"
+    }
+  },
+  {
+    "version": "7.5.8",
+    "buildNumber": "26BR1011",
+    "releaseDate": "2026-10-11",
+    "channel": "beta",
+    "channelTag": "[Beta]",
+    "isBeta": true,
+    "edition": "Multimodal Ledger, Isar DB & Apple HIG Precision",
+    "badgeColor": "#FF9F0A",
+    "isLatest": false,
+    "highlights": [
+      {
+        "title": "Native Isar Storage Engine",
+        "description": "Database migration to compiled Isar DB with O(1) secondary indices, binary range slicing, and background isolate processing for locked 120 FPS scrolling.",
+        "icon": "storage_rounded"
+      },
+      {
+        "title": "Multimodal Life Ledger",
+        "description": "Twitter/X style photo attachments with pinch-to-zoom full-screen lightboxes, plus high-fidelity voice notes with interactive waveform scrubbers and variable speeds.",
+        "icon": "photo_library_rounded"
+      },
+      {
+        "title": "Targets & Goals Overhaul",
+        "description": "Character countdown rings, dynamic daily pacing allocations, retroactive session timespan logging, and instant mid-session milestone confetti celebrations.",
+        "icon": "track_changes_rounded"
+      },
+      {
+        "title": "Apple HIG Startup & Performance",
+        "description": "Minimalist 350ms splash screen, instant cold boot runApp mount, 1.1MB wallpaper asset purge, 98% avatar RAM reduction, and adaptive GPU blur shader gating.",
+        "icon": "bolt_rounded"
+      },
+      {
+        "title": "3D Avatars & Holographic Pass",
+        "description": "12 3D Angry Birds character portraits, 16 Apple emoji presets, full-screen profile lightbox, collapsible header avatar, and exportable Apple Wallet Memento Mori Pass.",
+        "icon": "face_rounded"
+      },
+      {
+        "title": "Sovereign Gap Claiming & History Parity",
+        "description": "Conflict-free untracked gap claiming, native Cupertino swipe-to-delete confirmation dialogs, and full Calendar view parity with live session controls.",
+        "icon": "history_rounded"
+      },
+      {
+        "title": "System Diagnostics & Apple HIG Controls",
+        "description": "Single-pass iOS Update Center, 24-bar Adaptive Governor hardware visualizer, transparent telemetry disclosures, and 1:1 aligned tap delay slider.",
+        "icon": "system_update_rounded"
+      }
+    ],
+    "fullChangelog": [
+      "Storage Engine Evolution: Migrated from Hive to native compiled Isar DB with O(1) indices and O(log N) binary date range queries",
+      "Multimodal Media: Twitter/X style photo attachments, full-screen lightbox zoom, and native voice notes with waveform playback",
+      "Targets & Goals Engine: Character countdown ring, dynamic daily pacing, retroactive logging, and mid-session confetti celebrations",
+      "Startup Acceleration: Minimalist Apple HIG splash screen, instant runApp mount, 1.1MB asset purge, and 98% avatar RAM reduction",
+      "Personal Profile & Pass: 12 3D Angry Birds avatar presets, animated GIF support, collapsible header avatar, and Apple Wallet Memento Mori Pass",
+      "History & Ledger Integrity: Untracked gap claiming without conflict collisions, swipe-to-delete confirmation dialogs, and Calendar view parity",
+      "Diagnostics & Device Health: Single-pass Update Center, 24-bar Adaptive Governor hardware visualizer, and telemetry transparency monitor",
+      "Apple HIG Refinements: 1:1 aligned tap delay slider, beta language underline indicators, and God Mode Member badge",
+      "System Architecture: Notification Consistency Manager, ephemeral Intent Queue widget IPC, and daily WorkManager maintenance",
+      "Quality & Resilience: 279 automated unit and widget tests passing with 0 lint warnings and offline-first data protection"
+    ],
+    "downloads": {
+      "universalApk": "https://github.com/dheeraz101/Notekar-Android/releases/download/v7.5.8/NoteKar-v7.5.8-universal-release.apk",
+      "arm64Apk": "https://github.com/dheeraz101/Notekar-Android/releases/download/v7.5.8/NoteKar-v7.5.8-arm64-v8a-release.apk"
+    }
+  },
+  {
+    "version": "7.5.7",
+    "buildNumber": "26BR1004",
+    "releaseDate": "2026-10-04",
+    "channel": "beta",
+    "channelTag": "[Beta]",
+    "isBeta": true,
+    "edition": "High-Performance Engine & Fault Isolation",
+    "badgeColor": "#FF9F0A",
+    "isLatest": false,
+    "highlights": [
+      {
+        "title": "Concurrency Engine (Isolates)",
+        "description": "Heavy analytical computations across Life Audit and Executive Dashboard offloaded to background isolates for locked 120fps UI scrolling.",
+        "icon": "bolt_rounded"
+      },
+      {
+        "title": "High-Performance Search Indexing",
+        "description": "Sub-millisecond inverted token index engine with prefix trie hashtag autocomplete and candidate relevance ranking.",
+        "icon": "search_rounded"
+      },
+      {
+        "title": "Circuit Breaker Fault Isolation",
+        "description": "Automated 3-strike circuit breaker protecting Digital Wellbeing and third-party integrations from cascading crashes.",
+        "icon": "offline_bolt_rounded"
+      },
+      {
+        "title": "Secondary Indices & Binary Range Slices",
+        "description": "In-memory secondary ID index for O(1) lookups and O(log N) binary range slicing for instant date queries in MomentRepository.",
+        "icon": "layers_rounded"
+      },
+      {
+        "title": "Guaranteed Daily Maintenance Scheduler",
+        "description": "Native Android AlarmManager midnight maintenance trigger for automated rolling snapshots, 30-day trash auto-purging, and storage compaction.",
+        "icon": "schedule_rounded"
+      },
+      {
+        "title": "Life Audit Ledger in History",
+        "description": "Direct Life Audit action sheet route from History and PageStorageKey scroll position preservation.",
+        "icon": "auto_graph_rounded"
+      }
+    ],
+    "fullChangelog": [
+      "Concurrency Engine: LifeAuditService and DashboardMetricsService computeAsync offloaded to background isolates via Isolate.run",
+      "High-Performance Search: Inverted token index and O(K) hashtag autocomplete in SearchIndexService",
+      "Storage Engine Evolution: O(1) ID lookups and O(log N) binary range queries in MomentRepository",
+      "Circuit Breaker Service: 3-strike failure isolation with manual resets in Diagnostics & God Mode",
+      "Guaranteed OS Maintenance: Android AlarmManager midnight maintenance trigger (ACTION_DAILY_MAINTENANCE)",
+      "History & Life Audit: Direct Life Audit action sheet route and PageStorageKey scroll preservation",
+      "State Decoupling: Native SettingsController migration and synchronized Android Kotlin-Flutter pause state",
+      "Settings Search Indexing: Indexed routing for Fault Isolation, Floating Timer Pill, and Acoustic Feedback",
+      "Apple HIG Polish: Unified 28pt continuous squircle cards, expanded history layout, and refined typography",
+      "Automated unit and widget test suites passing with zero analyzer issues and offline-first core architecture"
+    ],
+    "downloads": {
+      "universalApk": "https://github.com/dheeraz101/Notekar-Android/releases/download/v7.5.7/NoteKar-v7.5.7-universal-release.apk",
+      "arm64Apk": "https://github.com/dheeraz101/Notekar-Android/releases/download/v7.5.7/NoteKar-v7.5.7-arm64-v8a-release.apk"
+    }
+  }
+]; removed bottom clock complication",
         "Upgraded launcher widget previews with photorealistic antialiased Bebas Neue assets"
       ],
       "downloads": {

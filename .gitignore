@@ -157,3 +157,7 @@ build/
 *.docx
 *.doc
 *.pdf
+
+# Internal Audit
+NOTEKAR_AUDIT.md
+*AUDIT*.md

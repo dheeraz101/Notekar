@@ -16,3 +16,8 @@ NoteKar operates on an **offline-first and privacy-focused architecture**.
 ---
 
 *Contact: yabp.support@gmail.com | Maintained by @dheeraz101*
+
+## Opt-In NetworkGate, Vault Encryption & Third-Party Credits
+- **NetworkGate (Opt-In Only):** NoteKar Android operates 100% offline by default. Network requests are strictly gated behind user opt-in (`NetworkGate`) and limited to GitHub release checks (`github.com`, `api.github.com`) and allowlisted GitHub cover image hosts (`raw.githubusercontent.com`, `*.githubusercontent.com`). Zero telemetry or analytics are ever transmitted.
+- **Encrypted `.notekar-vault` Exports:** Vault backups use PBKDF2-SHA256 (>= 100,000 iterations) key derivation and AES-256-GCM authenticated encryption locally on your device.
+- **3D & Asset Credits:** Powered by Google Filament 3D rendering and CC-BY-4.0 licensed assets where applicable.

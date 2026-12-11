@@ -13,3 +13,8 @@ By using NoteKar (Web PWA or Android App), you agree to these Terms of Use.
 ---
 
 *Contact: yabp.support@gmail.com | Maintained by @dheeraz101*
+
+## Opt-In NetworkGate, Vaults & Credits
+- **NetworkGate:** Any optional update check or GitHub cover banner fetch requires explicit user opt-in via `NetworkGate` and only contacts allowlisted GitHub hosts (`github.com`, `api.github.com`, `raw.githubusercontent.com`, `*.githubusercontent.com`).
+- **`.notekar-vault` Backups:** You are responsible for safeguarding your `.notekar-vault` passphrase; NoteKar has no servers and cannot recover lost passphrases.
+- **Credits:** Includes Google Filament 3D rendering and CC-BY-4.0 licensed assets.

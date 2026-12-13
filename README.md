@@ -3,7 +3,7 @@
 # 🌐 NoteKar Web PWA
 
 [![Version](https://img.shields.io/badge/version-3.2.7%20PWA-0070F3.svg?style=flat-square)](https://notekarapp.vercel.app/)
-[![Android Releases](https://img.shields.io/badge/Android%20Releases-v7.5.7%2B-248A3D.svg?style=flat-square&logo=android&logoColor=white)](https://github.com/dheeraz101/Notekar-Android)
+[![Android Releases](https://img.shields.io/badge/Android%20Releases-v8.0.2%2B-248A3D.svg?style=flat-square&logo=android&logoColor=white)](https://github.com/dheeraz101/Notekar-Android)
 [![Privacy](https://img.shields.io/badge/Privacy-100%25%20Offline-success.svg?style=flat-square&logo=ghostery&logoColor=white)](https://notekarapp.vercel.app/privacy.html)
 [![License: MIT](https://img.shields.io/badge/License-MIT-EAB308.svg?style=flat-square)](LICENSE)
 
